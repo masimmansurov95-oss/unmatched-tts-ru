@@ -90,12 +90,10 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/15679066002830163242/FAA30D30
 Images	https://steamusercontent-a.akamaihd.net/ugc/15780655408683431448/F382F60CB614E4CB344380A7C8BEF813C1BCEE78/	
 Assetbundles	https://steamusercontent-a.akamaihd.net/ugc/853850382731374838/D7F2147428782DDB0D00D4B51C75AC583D64A133/	Android Arm: Dice Cannon
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/	Алиса > Алиса > Jabberwock; Синдбад > Синдбад > The Porter; Цири > Цири > Ihuarraquax
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_token.png	Алиса > Алиса > Jabberwock
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203121195427201/B228EF36151B212FB33397E94DF17B512094BCA3/	Алиса > Алиса > Alice
 Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.obj	h > Алиса > Алиса
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.png	h > Алиса > Алиса
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/	Алиса > Алиса > The Jabberwock; Медуза > Медуза > Medusa; Синдбад > Синдбад > Voyages
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_health.png	Алиса > Алиса > The Jabberwock
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216033511605/DA3C023DC1869EBC9D9A1138255C0F943C7AC833/	Алиса > Алиса > Alice; Черная Борода > Черная Борода > Blackbeard
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/health.png	Алиса > Алиса > Alice
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277141021/40F204A1310BFD2D411066F0E99E8471587F1964/	h > Алиса > Алиса
@@ -119,7 +117,7 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277144182/0B4342533
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/medusa/harpy_token.png	h > Медуза > Медуза
 Models	https://steamusercontent-a.akamaihd.net/ugc/1816634508440336055/A50A8800D81DCE0DB7AC2D8309F2059C718BDDC8/	Медуза > Медуза > Медуза
 Models	https://steamusercontent-a.akamaihd.net/ugc/1816634508439667474/83ED803D295714A673D9AA68BED68087627CE073/	Медуза > Медуза > Медуза
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/medusa/health.png	Медуза > Медуза > Medusa
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/medusa/health_v2.png	Медуза > Медуза > Medusa
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277167063/73B7EDE67C82C27E6FDC2229CFE6923BCC12C488/	h > Медуза > Медуза
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277167504/7FEDEAC41C4CB8EB7C1C606FB4D871EF6A8E86FC/	h > Медуза > Медуза
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277171237/37E3097C00E1044BD55D506837CA3BB5C0BE4177/	h > Медуза > Медуза
@@ -138,7 +136,7 @@ Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/ma
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203002357620637/27C6CA317F2C37C2B4FCB9D92497C68E3B0C7B5B/	Синдбад > Синдбад > Sinbad
 Images	https://steamusercontent-a.akamaihd.net/ugc/1843664977723297889/E7D6644D08FE7CEA6D69000CA6A65273843AE094/	Синдбад > Синдбад > Voyages
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/porter_health.png	Синдбад > Синдбад > The Porter
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/health.png	Синдбад > Синдбад > Sinbad
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/health_v2.png	Синдбад > Синдбад > Sinbad
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277186559/A79439083CB257685391F9DE589A48F774CCE953/	h > Синдбад > Синдбад
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277187005/7FEDEAC41C4CB8EB7C1C606FB4D871EF6A8E86FC/	h > Синдбад > Синдбад
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277196338/79D909996124E1A5FDF87FEEF5C47AE11684CD8C/	h > Синдбад > Синдбад
@@ -224,7 +222,7 @@ Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/ma
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sherlock/watson_token.png	Шерлок Холмс > Шерлок Холмс > Dr. Watson
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216036042611/D64FF628189200EFE645DA3958E15C1BFA37D215/	Шерлок Холмс > Шерлок Холмс > Sherlock Holmes
 Images	https://steamusercontent-a.akamaihd.net/ugc/1026203216033989479/BF76D97677F86ABCB8D2085F0D57981E83F727AE/	Шерлок Холмс > Шерлок Холмс > Dr. Watson
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sherlock/health.png	Шерлок Холмс > Шерлок Холмс > Sherlock Holmes
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sherlock/health_v2.png	Шерлок Холмс > Шерлок Холмс > Sherlock Holmes
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277363870/C195A4D15B84D31DBB104111D7F00C2D8D1992FA/	h > Шерлок Холмс > Шерлок Холмс
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277364344/358C4313FF8CED707EE814F6C7019F34DB43D26E/	h > Шерлок Холмс > Шерлок Холмс
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277364578/E183CF57A9090E499F619443579F5878210DB906/	h > Шерлок Холмс > Шерлок Холмс
@@ -856,7 +854,7 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/2259180117393084866/5E9D380BC
 Images	https://steamusercontent-a.akamaihd.net/ugc/43447877055511757/B6EAF8140A126AE33C65207859671D3060E4099B/	Король Артур > Король Артур > Merlin
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203121195428971/52A63751E95033C282FE41A3CEB652CE57345974/	Король Артур > Король Артур > King Arthur
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/king_arthur/merlin_health.png	Король Артур > Король Артур > Merlin
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/king_arthur/health.png	Король Артур > Король Артур > King Arthur
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/king_arthur/health_v2.png	Король Артур > Король Артур > King Arthur
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277111168/9A1BDEEC267673031C993EB49E89CE8C6FFE6F72/	h > Король Артур > Король Артур
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277112060/7FEDEAC41C4CB8EB7C1C606FB4D871EF6A8E86FC/	h > Король Артур > Король Артур
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277116713/6A8AFD6994D3FBABB025FCFDDFB43EC223489E9A/	h > Король Артур > Король Артур
@@ -1067,7 +1065,7 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/9663692168413349440/42AB2ABCA
 Images	https://steamusercontent-a.akamaihd.net/ugc/10448751111950762243/2A39F52E99C9292337F8197EE82284A4521B14FB/	h > Локи > Локи
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203121195450197/018D3D455E31477A7840D1E53AE639C74378A18D/	Робин Гуд > Робин Гуд > Robin Hood
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/robin_hood/outlaw_token.png	Робин Гуд > Робин Гуд > Outlaw
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/robin_hood/health.png	Робин Гуд > Робин Гуд > Robin Hood
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/robin_hood/health_v2.png	Робин Гуд > Робин Гуд > Robin Hood
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277395435/1B70646623FBA6BDEE95B16AC9BA0BEE9FD52B25/	h > Робин Гуд > Робин Гуд
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277397512/C497AE8AAF1D371E358C9F85D0A04E3D121692CD/	h > Робин Гуд > Робин Гуд
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277396094/72136138F8F1B4349AE33DFD60B6FB14A7A3CAD0/	h > Робин Гуд > Робин Гуд
@@ -1305,7 +1303,7 @@ Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/ma
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/sister_2_token.png	Дракула > Дракула > Sister
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/sister_3_token.png	Дракула > Дракула > Sister
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216036073623/A4706274676396E6D0BB98F127977136CAEF962D/	Дракула > Дракула > Dracula
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/health.png	Дракула > Дракула > Dracula
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/health_v2.png	Дракула > Дракула > Dracula
 Images	https://steamusercontent-a.akamaihd.net/ugc/15838430295031040157/1C49AB03FA862535A755D48FC9DC0A42F7BB8897/	h > Дракула > Дракула
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277330120/98C712EE35FBE17B75FC08A792F5CB821549FB85/	h > Дракула > Дракула
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277328566/0C0B1427382F6CFEB816EBF266DC60A8207FB461/	h > Дракула > Дракула
@@ -1482,3 +1480,5 @@ Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/ma
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/token.png	Минато
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sun_wukong/figure.jpg	
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/yennenga/figure.jpg	
+Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_token_v2.obj	Алиса
+Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_health_v2.obj	Алиса
