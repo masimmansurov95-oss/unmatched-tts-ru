@@ -1471,7 +1471,7 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/10375161299625001455/B4A9C48E
 Images	https://i.imgur.com/ZQtmc0l.png	Лунный Рыцарь
 Images	https://i.imgur.com/FNAWtej.png	Дракула
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/bloody_mary/figure.jpg	
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover.png	Минато
+Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover_v2.png	Минато
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/deck_back.jpg	Минато
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/deck_face.jpg	Минато
 Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/figure.obj	Минато

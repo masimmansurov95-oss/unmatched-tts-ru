@@ -204851,8 +204851,8 @@
       "HideWhenFaceDown": false,
       "Hands": true,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover.png",
-        "ImageSecondaryURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover.png",
+        "ImageURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover_v2.png",
+        "ImageSecondaryURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/cover_v2.png",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
         "CustomTile": {
