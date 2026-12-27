@@ -90,12 +90,10 @@ Images	https://steamusercontent-a.akamaihd.net/ugc/15679066002830163242/FAA30D30
 Images	https://steamusercontent-a.akamaihd.net/ugc/15780655408683431448/F382F60CB614E4CB344380A7C8BEF813C1BCEE78/	
 Assetbundles	https://steamusercontent-a.akamaihd.net/ugc/853850382731374838/D7F2147428782DDB0D00D4B51C75AC583D64A133/	Android Arm: Dice Cannon
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/	Алиса > Алиса > Jabberwock; Синдбад > Синдбад > The Porter; Цири > Цири > Ihuarraquax
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_token.png	Алиса > Алиса > Jabberwock
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203121195427201/B228EF36151B212FB33397E94DF17B512094BCA3/	Алиса > Алиса > Alice
 Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.obj	h > Алиса > Алиса
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.png	h > Алиса > Алиса
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/	Алиса > Алиса > The Jabberwock; Медуза > Медуза > Medusa; Синдбад > Синдбад > Voyages
-Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_health.png	Алиса > Алиса > The Jabberwock
 Models	https://steamusercontent-a.akamaihd.net/ugc/1026203216033511605/DA3C023DC1869EBC9D9A1138255C0F943C7AC833/	Алиса > Алиса > Alice; Черная Борода > Черная Борода > Blackbeard
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/health.png	Алиса > Алиса > Alice
 Images	https://steamusercontent-a.akamaihd.net/ugc/1807643704277141021/40F204A1310BFD2D411066F0E99E8471587F1964/	h > Алиса > Алиса
@@ -1482,3 +1480,5 @@ Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/ma
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/minato/token.png	Минато
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sun_wukong/figure.jpg	
 Images	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/yennenga/figure.jpg	
+Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_token_v3.obj	Алиса
+Models	https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_health_v3.obj	Алиса
