@@ -6177,7 +6177,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028676220/7B32EBC7DBDF208ED59C0F4C5875C6700F3E0340/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -6351,8 +6351,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028633031/18533A0FDCA11CBCB4388F6F48518330EE137B75/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028633462/E83835F4221580066470F529119752B3DD40CD21/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/size_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -6417,7 +6417,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033701108/5BF69C1C369BA5ED1E54054718A3F5A8FBCCA898/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/jabberwock_health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -6482,7 +6482,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033511605/DA3C023DC1869EBC9D9A1138255C0F943C7AC833/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216034212638/E7EE9C7F89CE05B8AF0B3BC67E242599E62DE1EC/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/alice/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -8668,7 +8668,7 @@
                   "MeshIndex": -1,
                   "Number": 3,
                   "CustomImage": {
-                    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028675073/D8A524BE8FD747CAD3B4B7BACC3F582D3F117E75/",
+                    "ImageURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/medusa/harpy_token.png",
                     "ImageSecondaryURL": "",
                     "ImageScalar": 1.0,
                     "WidthScale": 0.0,
@@ -8846,7 +8846,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033976848/7385EFABBBF4F6C17F41F70C2365A506FE230EE7/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/medusa/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -10994,7 +10994,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028674462/5C4D2B4B183047E6E1FB3ED13D8C6ABF8C98472A/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/porter_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -11234,7 +11234,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216034220182/10147AE7B0A96E44AE90067198589D28BE3778CD/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/porter_health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -11299,7 +11299,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216034225438/1BD344EB5859A2B2A981188D37A4F5E4A7502922/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sinbad/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -18208,8 +18208,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911519422/4DD5098EEA4161646E07762C1E9C613299FB71D9/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911519852/934F0155C57251B8D700B4AB6C15D3C1C558D40D/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/jekyll_hyde/token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/jekyll_hyde/token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -18384,7 +18384,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033973185/3DFF158D732CECAD1FF01AB0D4977532D86B6057/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/jekyll_hyde/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -20547,8 +20547,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911431413/CEEDD25ADDFAA2E19EDC2CCA7AC2E3AA52C3A7CC/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911431797/4A1D270AA89F05729E64F4FC7F816C8416BC7AA0/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_1_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_1_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -20613,8 +20613,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911429753/8777C00D6945D67620A07FAFE6BB2CDAD8607004/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911533444/6691677BBD3D54796A50A832FF003504E078B96C/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_2_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_2_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -20679,8 +20679,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911432710/EB12E34D0B512578F51943EAA3FDD192CFAB9330/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203360911433024/8F8078B0BBC82EB79DA43ED035745DD0F57D6C8D/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_3_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/fog_3_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -20856,7 +20856,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033984852/BEEF9E3B52923A2E8F879DA9C801C3E5DB58D2A2/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/invisible_man/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -23030,8 +23030,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028668517/EB0B51850ACE45F9A52CAB31C9E02B47F5D03146/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028664939/5734295E2DFA6050682B8C76F955053B1E1DBC75/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/common/round_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sherlock/watson_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -23271,7 +23271,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033986321/443616E351B6E30B5AFD4725B2692B28099817F3/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sherlock/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -25436,8 +25436,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346317209/0C98FE59D6D8DB6509D6C8CEF8C4464356C76A09/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346309805/1145334A2F71BD508E83ED29129131A768B0E548/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/achilles/patroclus_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/achilles/patroclus_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -27833,8 +27833,8 @@
                   "LuaScriptState": "",
                   "XmlUI": "",
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346732737/CADCDDDAF34E060AD45B5D6DBC05934A848260F6/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/776230795964782822/0F4D812992BEF3B28007AF5914922B8500A7FCFB/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/bloody_mary/figure.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/bloody_mary/figure.jpg",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -27951,7 +27951,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346269129/7B1029BB4FEFC86E40B01757F801E8B5811DAC0D/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/bloody_mary/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -45701,7 +45701,7 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028668517/EB0B51850ACE45F9A52CAB31C9E02B47F5D03146/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/common/round_token.obj",
                     "DiffuseURL": "https://i.imgur.com/Tgzg3if.png",
                     "NormalURL": "",
                     "ColliderURL": "",
@@ -49501,8 +49501,8 @@
                   "HideWhenFaceDown": false,
                   "Hands": false,
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028668517/EB0B51850ACE45F9A52CAB31C9E02B47F5D03146/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028651697/8BFE9804D12DF46A93292702B86958A2B2EF2828/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/common/round_token.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/bigfoot/jackalope_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -100176,8 +100176,8 @@
                   "LuaScriptState": "",
                   "XmlUI": "",
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346733836/E293B72C99DEA64B7D610109F436C7967E691881/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/776230795964784580/47E1CE1DC57A273EE44887D0DD91F956396551EB/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/yennenga/figure.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/yennenga/figure.jpg",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -100294,7 +100294,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346271990/299B0D1B235F7E030147365D8C236AAD550A30F0/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/yennenga/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -112188,7 +112188,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033974769/6B0638FA284A9A92160B61112AFE9C5A42BC808E/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/king_arthur/merlin_health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -112253,7 +112253,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033975310/13577A99B86661AFC79F4CE2DFB9EFE8891DD197/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/king_arthur/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -114508,8 +114508,8 @@
                   "LuaScriptState": "",
                   "XmlUI": "",
                   "CustomMesh": {
-                    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346733228/AA79F693B0CEF7F0374A2A5A51D3DBC16DEC6930/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/776230795964787638/664D8AC27A46DC530D25689F3E908D1C24C21BB3/",
+                    "MeshURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sun_wukong/figure.obj",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sun_wukong/figure.jpg",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -114626,7 +114626,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1701785456346272864/94F357C1E3059C8A9E7B68483B6346F2280F87AF/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/sun_wukong/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -141278,7 +141278,7 @@
                   "MeshIndex": -1,
                   "Number": 4,
                   "CustomImage": {
-                    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028671592/8F9AEF5DD300A41CB1DD926849AD567FAD72D5D9/",
+                    "ImageURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/robin_hood/outlaw_token.png",
                     "ImageSecondaryURL": "",
                     "ImageScalar": 1.0,
                     "WidthScale": 0.0,
@@ -141391,7 +141391,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033982403/89E9A48090B2D4AEE1D95C80E47D6A95238F5DE0/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/robin_hood/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -177823,7 +177823,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028672614/9DD36A02CAE5C603E804FCDBE94150FBEF55697C/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/sister_1_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -177888,7 +177888,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028673583/0E1AA051B8144C5FD3F8B3140D5D6E237ABE6779/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/sister_2_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -177953,7 +177953,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203402978578686/9CF1E46831099B3DD6B367F78BB1B6169E5E787C/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216028673150/637CC6444179761A917B8F91CB4FC30FD7835BDD/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/sister_3_token.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
@@ -178128,7 +178128,7 @@
                   "Hands": false,
                   "CustomMesh": {
                     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033710122/3BEA746270C8F197B39EC4F13125C5B4AA590D61/",
-                    "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1026203216033970972/2D90DF99141333CCC154503155E47AFC788B96AF/",
+                    "DiffuseURL": "https://raw.githubusercontent.com/masimmansurov95-oss/unmatched-tts-ru/main/heroes/dracula/health.png",
                     "NormalURL": "",
                     "ColliderURL": "",
                     "Convex": true,
