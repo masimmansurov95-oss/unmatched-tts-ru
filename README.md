@@ -29,8 +29,8 @@ TTS загружает их прямо отсюда по ссылкам вида
 
 ## Как поставить мод
 
-1. Скачайте архив `Unmatched_Restore.zip` со страницы **Releases** (справа на странице репозитория)
-   или папку `mod/Unmatched_Restore` целиком.
+1. Скачайте архив по прямой ссылке:
+   https://github.com/masimmansurov95-oss/unmatched-tts-ru/raw/main/Unmatched_Restore.zip
 2. Закройте Tabletop Simulator, распакуйте архив и запустите `START.bat`.
 3. В TTS откройте **Save & Load → «Unmatched RU (восстановленный)»** (Mod Cache должен быть включён).
 
